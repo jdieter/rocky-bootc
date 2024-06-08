@@ -3,7 +3,7 @@
   "extends": [
     "github>platform-engineering-org/.github"
   ],
-  "baseBranches": ["main", "c9s", "c10s"],
+  "baseBranches": ["c9s", "c10s"],
   "customDatasources": {
     "c9s-compose": {
       "defaultRegistryUrlTemplate": "https://composes.stream.centos.org/production/",
@@ -27,7 +27,7 @@
       ],
       "datasourceTemplate": "custom.c9s-compose",
       "depNameTemplate": "CentOS-Stream-9",
-      "versioningTemplate": "regex:CentOS-Stream-9-(?<major>\\d{8})\\.0"
+      "versioningTemplate": "regex:CentOS-Stream-9-(?<major>\\d{8})\\.\\d"
     },
     {
       "customType": "regex",
@@ -41,7 +41,7 @@
       ],
       "datasourceTemplate": "custom.c10s-compose",
       "depNameTemplate": "CentOS-Stream-10",
-      "versioningTemplate": "regex:CentOS-Stream-10-(?<major>\\d{8})\\.0"
+      "versioningTemplate": "regex:CentOS-Stream-10-(?<major>\\d{8})\\.\\d"
     }
   ],
   "packageRules": [
