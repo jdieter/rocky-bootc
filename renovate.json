@@ -3,7 +3,7 @@
   "extends": [
     "github>platform-engineering-org/.github"
   ],
-  "baseBranches": ["/c\\d+s/"],
+  "baseBranches": ["/^c\\d+s$/"],
   "customDatasources": {
     "c9s-compose": {
       "defaultRegistryUrlTemplate": "https://composes.stream.centos.org/production/",
