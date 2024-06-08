@@ -50,14 +50,16 @@
       "extractVersion": "(?<version>.+)/$",
       "automerge": true,
       "schedule": ["at any time"],
-      "matchBaseBranches": ["c9s"]
+      "matchBaseBranches": ["c9s"],
+      "matchPackageNames": ["CentOS-Stream-9"]
     },
     {
       "matchDatasources": ["custom.c10s-compose"],
       "extractVersion": "(?<version>.+)/$",
       "automerge": true,
       "schedule": ["at any time"],
-      "matchBaseBranches": ["c10s"]
+      "matchBaseBranches": ["c10s"],
+      "matchPackageNames": ["CentOS-Stream-10"]
     },
     {
       "matchPackageNames": [
