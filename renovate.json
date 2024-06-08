@@ -27,7 +27,7 @@
       ],
       "datasourceTemplate": "custom.c9s-compose",
       "depNameTemplate": "CentOS-Stream-9",
-      "versioningTemplate": "regex:^CentOS-Stream-9-(?<major>\\d{8})\\.0$"
+      "versioningTemplate": "regex:CentOS-Stream-9-(?<major>\\d{8})\\.0"
     },
     {
       "customType": "regex",
@@ -41,21 +41,23 @@
       ],
       "datasourceTemplate": "custom.c10s-compose",
       "depNameTemplate": "CentOS-Stream-10",
-      "versioningTemplate": "regex:^CentOS-Stream-10-(?<major>\\d{8})\\.0$"
+      "versioningTemplate": "regex:CentOS-Stream-10-(?<major>\\d{8})\\.0"
     }
   ],
   "packageRules": [
     {
-      "matchDatasources": [
-        "custom.c9s-compose",
-        "custom.c10s-compose"
-      ],
+      "matchDatasources": ["custom.c9s-compose"],
       "extractVersion": "(?<version>.+)/$",
       "automerge": true,
-      "schedule": [
-        "at any time"
-      ],
-      "groupName": null
+      "schedule": ["at any time"],
+      "matchBaseBranches": ["c9s"]
+    },
+    {
+      "matchDatasources": ["custom.c10s-compose"],
+      "extractVersion": "(?<version>.+)/$",
+      "automerge": true,
+      "schedule": ["at any time"],
+      "matchBaseBranches": ["c10s"]
     },
     {
       "matchPackageNames": [
