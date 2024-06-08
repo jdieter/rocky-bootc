@@ -3,9 +3,14 @@
   "extends": [
     "github>platform-engineering-org/.github"
   ],
+  "baseBranches": ["main", "c9s", "c10s"],
   "customDatasources": {
     "c9s-compose": {
       "defaultRegistryUrlTemplate": "https://composes.stream.centos.org/production/",
+      "format": "html"
+    },
+    "c10s-compose": {
+      "defaultRegistryUrlTemplate": "https://composes.stream.centos.org/stream-10/production/",
       "format": "html"
     }
   },
@@ -13,7 +18,7 @@
     {
       "customType": "regex",
       "fileMatch": [
-        "c9s.repo",
+        "cs.repo",
         "centos-bootc-config.json"
       ],
       "matchStrings": [
@@ -23,12 +28,27 @@
       "datasourceTemplate": "custom.c9s-compose",
       "depNameTemplate": "CentOS-Stream-9",
       "versioningTemplate": "regex:^CentOS-Stream-9-(?<major>\\d{8})\\.0$"
+    },
+    {
+      "customType": "regex",
+      "fileMatch": [
+        "cs.repo",
+        "centos-bootc-config.json"
+      ],
+      "matchStrings": [
+        "https://composes.stream.centos.org/stream-10/production/(?<currentValue>.*)/compose/(.*)",
+        "\"redhat.compose-id\": \"(?<currentValue>.*)\""
+      ],
+      "datasourceTemplate": "custom.c10s-compose",
+      "depNameTemplate": "CentOS-Stream-10",
+      "versioningTemplate": "regex:^CentOS-Stream-10-(?<major>\\d{8})\\.0$"
     }
   ],
   "packageRules": [
     {
       "matchDatasources": [
-        "custom.c9s-compose"
+        "custom.c9s-compose",
+        "custom.c10s-compose"
       ],
       "extractVersion": "(?<version>.+)/$",
       "automerge": true,
