@@ -2,13 +2,13 @@ apiVersion: tekton.dev/v1beta1
 kind: PipelineRun
 metadata:
   annotations:
-    build.appstudio.openshift.io/repo: https://github.com/CentOS/centos-bootc?rev={{revision}}
+    build.appstudio.openshift.io/repo: https://gitlab.com/redhat/centos-stream/containers/bootc?rev={{revision}}
     build.appstudio.redhat.com/commit_sha: "{{revision}}"
     build.appstudio.redhat.com/pull_request_number: "{{pull_request_number}}"
     build.appstudio.redhat.com/target_branch: "{{target_branch}}"
     pipelinesascode.tekton.dev/max-keep-runs: "3"
     pipelinesascode.tekton.dev/on-cel-expression:
-      event == "pull_request" && target_branch == "main"
+      event == "pull_request" && target_branch == "c9s"
   creationTimestamp: null
   labels:
     appstudio.openshift.io/application: centos-bootc
@@ -19,7 +19,7 @@ metadata:
 spec:
   params:
     - name: image-file
-      value: centos-stream-9-tier1.yaml
+      value: centos-stream-tier1.yaml
     - name: git-url
       value: "{{repo_url}}"
     - name: output-image
