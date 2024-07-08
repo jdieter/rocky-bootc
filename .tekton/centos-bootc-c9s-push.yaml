@@ -23,7 +23,7 @@ spec:
     - name: git-url
       value: "{{repo_url}}"
     - name: output-image
-      value: quay.io/redhat-user-workloads/centos-bootc-tenant/bootc-c9s/centos-bootc-c9s:{{revision}}
+      value: quay.io/redhat-user-workloads/centos-bootc-tenant/centos-bootc-c9s/centos-bootc-c9s:{{revision}}
     - name: path-context
       value: .
     - name: revision
