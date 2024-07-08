@@ -21,7 +21,3 @@ repos:
           - --allow-missing-credentials
       - id: check-json
       - id: check-yaml
-  - repo: https://github.com/markdownlint/markdownlint
-    rev: v0.13.0
-    hooks:
-      - id: markdownlint
