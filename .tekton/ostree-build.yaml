@@ -189,7 +189,7 @@ spec:
           - name: name
             value: rpm-ostree
           - name: bundle
-            value: quay.io/redhat-appstudio-tekton-catalog/task-rpm-ostree:0.2@sha256:61ce589f0d0be66b230ba29dbc96b7696a1e493475dc4c6b1a351849ea7845dd
+            value: quay.io/redhat-appstudio-tekton-catalog/task-rpm-ostree:0.2@sha256:046e91b5798359c03eea50cea5225587fcdd0174977a5ffdb251b18bd5729061
           - name: kind
             value: task
         resolver: bundles
@@ -226,7 +226,7 @@ spec:
           - name: name
             value: rpm-ostree
           - name: bundle
-            value: quay.io/redhat-appstudio-tekton-catalog/task-rpm-ostree:0.2@sha256:61ce589f0d0be66b230ba29dbc96b7696a1e493475dc4c6b1a351849ea7845dd
+            value: quay.io/redhat-appstudio-tekton-catalog/task-rpm-ostree:0.2@sha256:046e91b5798359c03eea50cea5225587fcdd0174977a5ffdb251b18bd5729061
           - name: kind
             value: task
         resolver: bundles
@@ -323,7 +323,7 @@ spec:
           - name: name
             value: clair-scan
           - name: bundle
-            value: quay.io/redhat-appstudio-tekton-catalog/task-clair-scan:0.2@sha256:c19b631df88bdc1099aef127916f440fff933f9616c5177731d12c919bcc76a6
+            value: quay.io/redhat-appstudio-tekton-catalog/task-clair-scan:0.2@sha256:cf9edf8ae0dbf7597a9d47bd1865f84d1e900f033057ecd7e2946ac5fce351d3
           - name: kind
             value: task
         resolver: bundles
