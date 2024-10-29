@@ -5,7 +5,7 @@
     "github>platform-engineering-org/.github//konflux.json"
 
   ],
-  "baseBranches": ["/^c\\d+s$/"],
+  "baseBranches": ["/^c\\d+s$/","el9.4-backports"],
   "customDatasources": {
     "c9s-compose": {
       "defaultRegistryUrlTemplate": "https://composes.stream.centos.org/production/",
