@@ -64,6 +64,13 @@
       "matchPackageNames": ["CentOS-Stream-10"]
     },
     {
+      "matchDatasources": ["custom.c9s-compose"],
+      "extractVersion": "(?<version>.+)/$",
+      "matchBaseBranches": ["el9.4-backports"],
+      "matchPackageNames": ["CentOS-Stream-9"],
+      "enable": false
+    },
+    {
       "matchPackageNames": [
         "quay.io/centos-bootc/bootc-image-builder"
       ],
