@@ -68,7 +68,7 @@
       "extractVersion": "(?<version>.+)/$",
       "matchBaseBranches": ["el9.4-backports"],
       "matchPackageNames": ["CentOS-Stream-9"],
-      "enable": false
+      "enabled": false
     },
     {
       "matchPackageNames": [
