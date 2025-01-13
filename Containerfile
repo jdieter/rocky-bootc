@@ -24,7 +24,8 @@
 # In the future some of this can be lifted.
 
 FROM quay.io/centos/centos:stream9 as repos
-FROM quay.io/centos-bootc/bootc-image-builder:latest as builder
+FROM quay.io/centos/centos:stream9 as builder
+RUN dnf -y install rpm-ostree selinux-policy-targeted
 ARG MANIFEST=centos-stream-tier1.yaml
 # XXX: we should just make sure our in-tree c9s repo points to the c9s paths and doesn't require vars to avoid these steps entirely
 COPY --from=repos /etc/dnf/vars /etc/dnf/vars
