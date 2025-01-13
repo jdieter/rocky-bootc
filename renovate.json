@@ -21,11 +21,11 @@
       "customType": "regex",
       "fileMatch": [
         "cs.repo",
-        "centos-bootc-config.json"
+        "Containerfile"
       ],
       "matchStrings": [
         "https://composes.stream.centos.org/production/(?<currentValue>.*)/compose/(.*)",
-        "\"redhat.compose-id\": \"(?<currentValue>.*)\""
+        "redhat.compose-id=\"(?<currentValue>.*)\""
       ],
       "datasourceTemplate": "custom.c9s-compose",
       "depNameTemplate": "CentOS-Stream-9",
@@ -35,11 +35,11 @@
       "customType": "regex",
       "fileMatch": [
         "cs.repo",
-        "centos-bootc-config.json"
+        "Containerfile"
       ],
       "matchStrings": [
         "https://composes.stream.centos.org/stream-10/production/(?<currentValue>.*)/compose/(.*)",
-        "\"redhat.compose-id\": \"(?<currentValue>.*)\""
+        "redhat.compose-id=\"(?<currentValue>.*)\""
       ],
       "datasourceTemplate": "custom.c10s-compose",
       "depNameTemplate": "CentOS-Stream-10",
