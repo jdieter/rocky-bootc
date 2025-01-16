@@ -23,29 +23,18 @@
 # Because it's generating a base image and uses containerization features itself.
 # In the future some of this can be lifted.
 
-FROM quay.io/centos/centos:stream9 as repos
 FROM quay.io/centos/centos:stream9 as builder
-RUN dnf -y install rpm-ostree selinux-policy-targeted
+# skip gpgcheck due to gpgcheck="" in cachi2.repo
+RUN dnf -y --nogpgcheck install rpm-ostree selinux-policy-targeted
 ARG MANIFEST=centos-stream-tier1.yaml
-# XXX: we should just make sure our in-tree c9s repo points to the c9s paths and doesn't require vars to avoid these steps entirely
-COPY --from=repos /etc/dnf/vars /etc/dnf/vars
-# The input git repository has .repo files committed to git rpm-ostree has historically
-# emphasized that.  But here, we are fetching the repos from the container base image.
-# So copy the source, and delete the hardcoded ones in git, and use the container base
-# image ones.  We can drop the ones commited to git when we hard switch to Containerfile.
 COPY . /src
 WORKDIR /src
 RUN rm -vf /src/*.repo
-COPY --from=repos /etc/yum.repos.d/centos.repo cs.repo
-COPY --from=repos /etc/pki/rpm-gpg/RPM-GPG-KEY-centosofficial /etc/pki/rpm-gpg
-# rpm-ostree doesn't honor /etc/dnf/vars right now
-RUN for n in $(ls /etc/dnf/vars); do v=$(cat /etc/dnf/vars/$n); sed -ie s,\$${n},$v, cs.repo; done
-#we add repo file with nfv and rt repos on top
-COPY --from=repos /etc/yum.repos.d/centos-addons.repo .
-RUN for n in $(ls /etc/dnf/vars); do v=$(cat /etc/dnf/vars/$n); sed -ie s,\$${n},$v, centos-addons.repo; done
-###
+# make locally cached deps cachi2.repo available in the build context
+RUN cp -v /etc/yum.repos.d/*.repo /src
+# ``rpm-ostree compose`` looks for repofiles in that same directory as the MANIFEST file is in
 RUN --mount=type=cache,target=/workdir --mount=type=bind,rw=true,src=.,dst=/buildcontext,bind-propagation=shared \
-    rpm-ostree compose image --image-config centos-bootc-config.json --cachedir=/workdir --format=ociarchive --initialize ${MANIFEST} /buildcontext/out.ociarchive
+      rpm-ostree compose image --cachedir=/workdir --format=ociarchive --initialize --image-config=centos-bootc-config.json ${MANIFEST} /buildcontext/out.ociarchive
 
 FROM oci-archive:./out.ociarchive
 # Need to reference builder here to force ordering. But since we have to run
@@ -56,6 +45,6 @@ RUN --mount=type=bind,from=builder,src=.,target=/var/tmp --mount=type=bind,rw=tr
 LABEL redhat.compose-id="CentOS-Stream-9-20250115.0"
 
 LABEL containers.bootc="1" \
-      bootc.diskimage-builder="quay.io/centos-bootc/bootc-image-builder" \
+      bootc.diskimage-builder="quay.io/centos/centos:stream9" \
       redhat.id="centos" \
       redhat.version-id="9"
