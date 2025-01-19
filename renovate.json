@@ -3,9 +3,11 @@
   "extends": [
     "github>platform-engineering-org/.github",
     "github>platform-engineering-org/.github//konflux.json"
-
   ],
-  "baseBranches": ["/^c\\d+s$/","el9.4-backports"],
+  "baseBranches": [
+    "/^c\\d+s$/",
+    "el9.4-backports"
+  ],
   "customDatasources": {
     "c9s-compose": {
       "defaultRegistryUrlTemplate": "https://composes.stream.centos.org/production/",
@@ -20,7 +22,20 @@
     {
       "customType": "regex",
       "fileMatch": [
+        "date.txt"
+      ],
+      "matchStrings": [
+        "today=(?<currentValue>.*)"
+      ],
+      "datasourceTemplate": "custom.dates",
+      "depNameTemplate": "today",
+      "versioningTemplate": "regex:^(?<major>\\d{4})-(?<minor>\\d{2})-(?<patch>\\d{2})$"
+    },
+    {
+      "customType": "regex",
+      "fileMatch": [
         "cs.repo",
+        "cs-source.repo",
         "Containerfile"
       ],
       "matchStrings": [
@@ -35,6 +50,7 @@
       "customType": "regex",
       "fileMatch": [
         "cs.repo",
+        "cs-source.repo",
         "Containerfile"
       ],
       "matchStrings": [
@@ -48,26 +64,60 @@
   ],
   "packageRules": [
     {
-      "matchDatasources": ["custom.c9s-compose"],
-      "extractVersion": "(?<version>.+)/$",
-      "automerge": true,
-      "schedule": ["at any time"],
-      "matchBaseBranches": ["c9s"],
-      "matchPackageNames": ["CentOS-Stream-9"]
+      "matchDatasources": [
+        "custom.dates"
+      ],
+      "enabled": true
     },
     {
-      "matchDatasources": ["custom.c10s-compose"],
-      "extractVersion": "(?<version>.+)/$",
-      "automerge": true,
-      "schedule": ["at any time"],
-      "matchBaseBranches": ["c10s"],
-      "matchPackageNames": ["CentOS-Stream-10"]
+      "matchDepNames": [
+        "konflux-ci/rpm-lockfile-prototype"
+      ],
+      "enabled": true
     },
     {
-      "matchDatasources": ["custom.c9s-compose"],
+      "matchDatasources": [
+        "custom.c9s-compose"
+      ],
       "extractVersion": "(?<version>.+)/$",
-      "matchBaseBranches": ["el9.4-backports"],
-      "matchPackageNames": ["CentOS-Stream-9"],
+      "automerge": true,
+      "schedule": [
+        "at any time"
+      ],
+      "matchBaseBranches": [
+        "c9s"
+      ],
+      "matchPackageNames": [
+        "CentOS-Stream-9"
+      ]
+    },
+    {
+      "matchDatasources": [
+        "custom.c10s-compose"
+      ],
+      "extractVersion": "(?<version>.+)/$",
+      "automerge": true,
+      "schedule": [
+        "at any time"
+      ],
+      "matchBaseBranches": [
+        "c10s"
+      ],
+      "matchPackageNames": [
+        "CentOS-Stream-10"
+      ]
+    },
+    {
+      "matchDatasources": [
+        "custom.c9s-compose"
+      ],
+      "extractVersion": "(?<version>.+)/$",
+      "matchBaseBranches": [
+        "el9.4-backports"
+      ],
+      "matchPackageNames": [
+        "CentOS-Stream-9"
+      ],
       "enabled": false
     },
     {
