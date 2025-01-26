@@ -9,6 +9,13 @@
     "el9.4-backports"
   ],
   "customDatasources": {
+    "dates": {
+      "defaultRegistryUrlTemplate": "https://www.timeapi.io/api/Time/current/zone?timeZone=Israel",
+      "transformTemplates": [
+        "{\"releases\":[{\"version\": $substringBefore($$.dateTime,\"T\")}]}"
+      ],
+      "format": "json"
+    },
     "c9s-compose": {
       "defaultRegistryUrlTemplate": "https://composes.stream.centos.org/production/",
       "format": "html"
