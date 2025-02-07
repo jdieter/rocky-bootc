@@ -133,5 +133,14 @@
       ],
       "pinDigests": false
     }
-  ]
+  ],
+  "postUpgradeTasks": {
+    "commands": [
+      "make lockfile CI=CI"
+    ],
+    "fileFilters": [
+      "rpms.lock.yaml"
+    ],
+    "executionMode": "branch"
+  }
 }
