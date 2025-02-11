@@ -11,3 +11,4 @@ as a git submodule, and defines the CentOS Stream images.
 ## Build system information
 
 The build system is maintained [in a Konflux pipeline](https://console.redhat.com/preview/application-pipeline/workspaces/centos-bootc/applications/centos-bootc-c9s).
+The container image output is `quay.io/centos-bootc/centos-bootc:stream9`.
