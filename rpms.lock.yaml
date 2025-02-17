@@ -564,6 +564,20 @@ arches:
     name: audit-libs
     evr: 3.1.5-3.el9
     sourcerpm: audit-3.1.5-3.el9.src.rpm
+  - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/aarch64/os/Packages/authselect-1.2.6-3.el9.aarch64.rpm
+    repoid: baseos
+    size: 145162
+    checksum: sha256:c1e902c549bc3598e5cbf2a99fe4dc7fcbee6952d481b4e6c76d8a0014cc75f2
+    name: authselect
+    evr: 1.2.6-3.el9
+    sourcerpm: authselect-1.2.6-3.el9.src.rpm
+  - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/aarch64/os/Packages/authselect-libs-1.2.6-3.el9.aarch64.rpm
+    repoid: baseos
+    size: 261896
+    checksum: sha256:a55314d6d79beda81bff332016676f508c37c93a745b489afbcd8f996822bf4a
+    name: authselect-libs
+    evr: 1.2.6-3.el9
+    sourcerpm: authselect-1.2.6-3.el9.src.rpm
   - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/aarch64/os/Packages/avahi-libs-0.8-21.el9.aarch64.rpm
     repoid: baseos
     size: 68339
@@ -3340,6 +3354,12 @@ arches:
     checksum: sha256:d678d343c7a44763def5b3e4cfdf5e6307628ea34b0d9ffcb04714da8d7a4724
     name: audit
     evr: 3.1.5-3.el9
+  - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/source/tree/Packages/authselect-1.2.6-3.el9.src.rpm
+    repoid: baseos-source
+    size: 769735
+    checksum: sha256:9dd61e5fc60a7dbed317bd9f3d6dbe8a1820cf106ff529224cc0e250a0c7d689
+    name: authselect
+    evr: 1.2.6-3.el9
   - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/source/tree/Packages/avahi-0.8-21.el9.src.rpm
     repoid: baseos-source
     size: 1625004
@@ -5320,6 +5340,20 @@ arches:
     name: audit-libs
     evr: 3.1.5-3.el9
     sourcerpm: audit-3.1.5-3.el9.src.rpm
+  - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/ppc64le/os/Packages/authselect-1.2.6-3.el9.ppc64le.rpm
+    repoid: baseos
+    size: 146240
+    checksum: sha256:cc4a13e738694dfa9862fdee110fc0249377090f3f7688fe37c4f1f73ea7499a
+    name: authselect
+    evr: 1.2.6-3.el9
+    sourcerpm: authselect-1.2.6-3.el9.src.rpm
+  - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/ppc64le/os/Packages/authselect-libs-1.2.6-3.el9.ppc64le.rpm
+    repoid: baseos
+    size: 267349
+    checksum: sha256:e4d014f31fa35ff65773e90df6c52d3e2256bd87ffe9dcc5ce13718c1b3f2f7f
+    name: authselect-libs
+    evr: 1.2.6-3.el9
+    sourcerpm: authselect-1.2.6-3.el9.src.rpm
   - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/ppc64le/os/Packages/avahi-libs-0.8-21.el9.ppc64le.rpm
     repoid: baseos
     size: 73700
@@ -8103,6 +8137,12 @@ arches:
     checksum: sha256:d678d343c7a44763def5b3e4cfdf5e6307628ea34b0d9ffcb04714da8d7a4724
     name: audit
     evr: 3.1.5-3.el9
+  - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/source/tree/Packages/authselect-1.2.6-3.el9.src.rpm
+    repoid: baseos-source
+    size: 769735
+    checksum: sha256:9dd61e5fc60a7dbed317bd9f3d6dbe8a1820cf106ff529224cc0e250a0c7d689
+    name: authselect
+    evr: 1.2.6-3.el9
   - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/source/tree/Packages/avahi-0.8-21.el9.src.rpm
     repoid: baseos-source
     size: 1625004
@@ -10062,6 +10102,20 @@ arches:
     name: audit-libs
     evr: 3.1.5-3.el9
     sourcerpm: audit-3.1.5-3.el9.src.rpm
+  - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/s390x/os/Packages/authselect-1.2.6-3.el9.s390x.rpm
+    repoid: baseos
+    size: 144389
+    checksum: sha256:e3ab6d7ccd1f73c9ffe21f9d5fa31e99221400cd6cd6289b73f7d5c161c841ef
+    name: authselect
+    evr: 1.2.6-3.el9
+    sourcerpm: authselect-1.2.6-3.el9.src.rpm
+  - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/s390x/os/Packages/authselect-libs-1.2.6-3.el9.s390x.rpm
+    repoid: baseos
+    size: 259331
+    checksum: sha256:d9c0b01a76e146c5f635b8e3f08af32e19075d4a292cdb20a516f61c9728d371
+    name: authselect-libs
+    evr: 1.2.6-3.el9
+    sourcerpm: authselect-1.2.6-3.el9.src.rpm
   - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/s390x/os/Packages/avahi-libs-0.8-21.el9.s390x.rpm
     repoid: baseos
     size: 67501
@@ -12727,6 +12781,12 @@ arches:
     checksum: sha256:d678d343c7a44763def5b3e4cfdf5e6307628ea34b0d9ffcb04714da8d7a4724
     name: audit
     evr: 3.1.5-3.el9
+  - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/source/tree/Packages/authselect-1.2.6-3.el9.src.rpm
+    repoid: baseos-source
+    size: 769735
+    checksum: sha256:9dd61e5fc60a7dbed317bd9f3d6dbe8a1820cf106ff529224cc0e250a0c7d689
+    name: authselect
+    evr: 1.2.6-3.el9
   - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/source/tree/Packages/avahi-0.8-21.el9.src.rpm
     repoid: baseos-source
     size: 1625004
@@ -14634,6 +14694,20 @@ arches:
     name: audit-libs
     evr: 3.1.5-3.el9
     sourcerpm: audit-3.1.5-3.el9.src.rpm
+  - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/x86_64/os/Packages/authselect-1.2.6-3.el9.x86_64.rpm
+    repoid: baseos
+    size: 145454
+    checksum: sha256:804d529a885f29dbb3a216198c894070cd9a4986c0504bafbd22c7b3c4bdb92f
+    name: authselect
+    evr: 1.2.6-3.el9
+    sourcerpm: authselect-1.2.6-3.el9.src.rpm
+  - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/x86_64/os/Packages/authselect-libs-1.2.6-3.el9.x86_64.rpm
+    repoid: baseos
+    size: 262269
+    checksum: sha256:d600eafd6c1713c36b42e72460e64e4807cdda8ef009663c89b72f2657ec999c
+    name: authselect-libs
+    evr: 1.2.6-3.el9
+    sourcerpm: authselect-1.2.6-3.el9.src.rpm
   - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/x86_64/os/Packages/avahi-libs-0.8-21.el9.x86_64.rpm
     repoid: baseos
     size: 69952
@@ -17431,6 +17505,12 @@ arches:
     checksum: sha256:d678d343c7a44763def5b3e4cfdf5e6307628ea34b0d9ffcb04714da8d7a4724
     name: audit
     evr: 3.1.5-3.el9
+  - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/source/tree/Packages/authselect-1.2.6-3.el9.src.rpm
+    repoid: baseos-source
+    size: 769735
+    checksum: sha256:9dd61e5fc60a7dbed317bd9f3d6dbe8a1820cf106ff529224cc0e250a0c7d689
+    name: authselect
+    evr: 1.2.6-3.el9
   - url: https://composes.stream.centos.org/production/CentOS-Stream-9-20250212.0/compose/BaseOS/source/tree/Packages/avahi-0.8-21.el9.src.rpm
     repoid: baseos-source
     size: 1625004
