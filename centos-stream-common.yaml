@@ -7,6 +7,8 @@ packages:
   - subscription-manager
  # https://issues.redhat.com/browse/RHEL-35291
   - dnf-yum
+ # https://issues.redhat.com/browse/RHEL-76811
+  - authselect
 
 # Configuration for bootc
 postprocess:
