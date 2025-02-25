@@ -1,8 +1,0 @@
-releasever: stream9
-variables:
-  distro: "stream9"
-repovars:
-  stream: "9-stream"
-
-include:
-  - centos-stream-common.yaml
