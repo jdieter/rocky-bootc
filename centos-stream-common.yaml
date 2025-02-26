@@ -9,6 +9,8 @@ packages:
   - dnf-yum
  # https://issues.redhat.com/browse/RHEL-76811
   - authselect
+ # dnf-bootc depends on libraries DNF needs for bootc integration
+  - dnf-bootc
 
 # Configuration for bootc
 postprocess:
