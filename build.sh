@@ -3,6 +3,10 @@
 set -xeuo pipefail
 # Some sanity checks
 ./preflight.sh
+
+# Update
+rpm -Uvh https://kojihub.stream.centos.org/kojifiles/packages/rpm-ostree/2025.6/2.el9/$(arch)/rpm-ostree-{,libs-,}2025.6-2.el9.$(arch).rpm
+
 # Put our manifests into the builder image in the same location they'll be in the
 # final image.
 ./install-manifests
