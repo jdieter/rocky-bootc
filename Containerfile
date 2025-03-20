@@ -27,7 +27,7 @@ LABEL redhat.compose-id="CentOS-Stream-9-20250319.0"
 # so we can do direct upgrades from old bootc in RHEL 9.4.
 LABEL containers.bootc="1" \
       ostree.bootable="1" \
-      org.opencontainers.image.version=10 \
+      org.opencontainers.image.version=9 \
       bootc.diskimage-builder="quay.io/centos-bootc/bootc-image-builder" \
       redhat.id="centos" \
       redhat.version-id="9"
