@@ -4,8 +4,9 @@ set -xeuo pipefail
 # Some sanity checks
 ./preflight.sh
 
-# Update
-rpm -Uvh https://kojihub.stream.centos.org/kojifiles/packages/rpm-ostree/2025.6/2.el9/$(arch)/rpm-ostree-{,libs-,}2025.6-2.el9.$(arch).rpm
+# Update rpm-ostree for https://issues.redhat.com/browse/RHEL-84351
+arch=$(arch)
+rpm -Uvh https://download.copr.fedorainfracloud.org/results/@CoreOS/continuous/centos-stream-9-${arch}/08799604-rpm-ostree/rpm-ostree-{,libs-}2025.6.18.g5c9af091-1.el9.${arch}.rpm
 
 # Put our manifests into the builder image in the same location they'll be in the
 # final image.
