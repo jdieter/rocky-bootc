@@ -3,8 +3,10 @@ packages:
   - subscription-manager
  # https://issues.redhat.com/browse/RHEL-35291
   - dnf-yum
- # dnf-bootc depends on libraries DNF needs for bootc integration
+  # dnf-bootc depends on libraries DNF needs for bootc integration
   - dnf-bootc
+  # https://gitlab.com/redhat/rhel/bifrost/rhel-bootc/-/issues/344
+  - rhc
 
 # Configuration for bootc
 postprocess:

@@ -74,6 +74,13 @@ arches:
     name: catatonit
     evr: 5:0.2.1-1.el10
     sourcerpm: catatonit-0.2.1-1.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/aarch64/os/Packages/checkpolicy-3.8-1.el10.aarch64.rpm
+    repoid: appstream
+    size: 362407
+    checksum: sha256:88cd5a7f2e0afbed1514f5cb9095b2b949fb5d56f5b65219b1c79968e1c32aaa
+    name: checkpolicy
+    evr: 3.8-1.el10
+    sourcerpm: checkpolicy-3.8-1.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/aarch64/os/Packages/cloud-utils-growpart-0.33-11.el10.noarch.rpm
     repoid: appstream
     size: 35591
@@ -207,6 +214,13 @@ arches:
     name: gnupg2-smime
     evr: 2.4.5-2.el10
     sourcerpm: gnupg2-2.4.5-2.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/aarch64/os/Packages/insights-client-3.10.0-1.el10.noarch.rpm
+    repoid: appstream
+    size: 1278258
+    checksum: sha256:628b5faa9897780e0d27810fc08db2eda0bc6ef2844008baf9e284debac22665
+    name: insights-client
+    evr: 3.10.0-1.el10
+    sourcerpm: insights-client-3.10.0-1.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/aarch64/os/Packages/intel-gpu-firmware-20250314-15.el10.noarch.rpm
     repoid: appstream
     size: 9272813
@@ -466,6 +480,13 @@ arches:
     name: podman
     evr: 6:5.4.0-3.el10
     sourcerpm: podman-5.4.0-3.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/aarch64/os/Packages/policycoreutils-python-utils-3.8-1.el10.noarch.rpm
+    repoid: appstream
+    size: 48756
+    checksum: sha256:804b114ce6f5eeb314cc4bf14d4b08a4181b090ef744e8757a54b95ebe0aae57
+    name: policycoreutils-python-utils
+    evr: 3.8-1.el10
+    sourcerpm: policycoreutils-3.8-1.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/aarch64/os/Packages/python-unversioned-command-3.12.10-2.el10.noarch.rpm
     repoid: appstream
     size: 12960
@@ -473,6 +494,20 @@ arches:
     name: python-unversioned-command
     evr: 3.12.10-2.el10
     sourcerpm: python3.12-3.12.10-2.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/aarch64/os/Packages/python3-audit-4.0.3-4.el10.aarch64.rpm
+    repoid: appstream
+    size: 72217
+    checksum: sha256:848a685eff4d73f28368b9d58cd462e574cc51cf3b79859f923386591fd40bf7
+    name: python3-audit
+    evr: 4.0.3-4.el10
+    sourcerpm: audit-4.0.3-4.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/aarch64/os/Packages/python3-distro-1.9.0-5.el10.noarch.rpm
+    repoid: appstream
+    size: 48911
+    checksum: sha256:27a9a36b6c0032b9e9dce3c10b4e7d4a28e772b9d9004273e21b43d0c162dd1b
+    name: python3-distro
+    evr: 1.9.0-5.el10
+    sourcerpm: python-distro-1.9.0-5.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/aarch64/os/Packages/python3-file-magic-5.45-7.el10.noarch.rpm
     repoid: appstream
     size: 20755
@@ -480,6 +515,34 @@ arches:
     name: python3-file-magic
     evr: 5.45-7.el10
     sourcerpm: file-5.45-7.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/aarch64/os/Packages/python3-libselinux-3.8-1.el10.aarch64.rpm
+    repoid: appstream
+    size: 200663
+    checksum: sha256:38a9bc86ecd1c36f4a2162d0081b14f52430e3c15451f01845419dfd872041fc
+    name: python3-libselinux
+    evr: 3.8-1.el10
+    sourcerpm: libselinux-3.8-1.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/aarch64/os/Packages/python3-libsemanage-3.8.1-1.el10.aarch64.rpm
+    repoid: appstream
+    size: 85763
+    checksum: sha256:fdff0d7d72cc5bc84f06fcb7c998730d49907dc88ba41adf46ac13e86523486b
+    name: python3-libsemanage
+    evr: 3.8.1-1.el10
+    sourcerpm: libsemanage-3.8.1-1.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/aarch64/os/Packages/python3-policycoreutils-3.8-1.el10.noarch.rpm
+    repoid: appstream
+    size: 2323507
+    checksum: sha256:a876d9d28e5803ef0d2cc1cccea6c22c98a5631dea360d79e22836b00471c2fe
+    name: python3-policycoreutils
+    evr: 3.8-1.el10
+    sourcerpm: policycoreutils-3.8-1.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/aarch64/os/Packages/rhc-0.3.1-2.el10.aarch64.rpm
+    repoid: appstream
+    size: 3020355
+    checksum: sha256:af79c2fd7c8a6a98a93e6177f15ba381c19e15ad7ce02e9dcfdbd935b471ae34
+    name: rhc
+    evr: 1:0.3.1-2.el10
+    sourcerpm: rhc-0.3.1-2.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/aarch64/os/Packages/rpm-ostree-2025.7-2.el10.aarch64.rpm
     repoid: appstream
     size: 4137885
@@ -571,6 +634,20 @@ arches:
     name: xkeyboard-config
     evr: 2.41-3.el10
     sourcerpm: xkeyboard-config-2.41-3.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/aarch64/os/Packages/yggdrasil-0.4.5-2.el10.aarch64.rpm
+    repoid: appstream
+    size: 5317898
+    checksum: sha256:1317179850a0b1c8b0e5387a9b130688d6db74f8e805979bd7c8ec13dfcb78f2
+    name: yggdrasil
+    evr: 0.4.5-2.el10
+    sourcerpm: yggdrasil-0.4.5-2.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/aarch64/os/Packages/yggdrasil-worker-package-manager-0.2.3-3.el10.aarch64.rpm
+    repoid: appstream
+    size: 1609253
+    checksum: sha256:6997f1f269aa4d28c85c24ac161633fef711ab671fb42aad91bce15a8255d54c
+    name: yggdrasil-worker-package-manager
+    evr: 0.2.3-3.el10
+    sourcerpm: yggdrasil-worker-package-manager-0.2.3-3.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/aarch64/os/Packages/zram-generator-1.1.2-14.el10.aarch64.rpm
     repoid: appstream
     size: 401757
@@ -1327,6 +1404,13 @@ arches:
     name: hostname
     evr: 3.23-14.el10
     sourcerpm: hostname-3.23-14.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/aarch64/os/Packages/hwdata-0.379-10.4.el10.noarch.rpm
+    repoid: baseos
+    size: 1722549
+    checksum: sha256:2194ea1c62ab0b9c541af7ab6bb5a55a249c85869005f0c1eaf2a06252a196d4
+    name: hwdata
+    evr: 0.379-10.4.el10
+    sourcerpm: hwdata-0.379-10.4.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/aarch64/os/Packages/ima-evm-utils-1.6.2-2.el10.aarch64.rpm
     repoid: baseos
     size: 73778
@@ -2461,6 +2545,13 @@ arches:
     name: pam-libs
     evr: 1.6.1-7.el10
     sourcerpm: pam-1.6.1-7.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/aarch64/os/Packages/pciutils-3.13.0-5.el10.aarch64.rpm
+    repoid: baseos
+    size: 104398
+    checksum: sha256:6d8394c597cadd53270bbaed0a1058da500c859db1813b7b62928b08850a344b
+    name: pciutils
+    evr: 3.13.0-5.el10
+    sourcerpm: pciutils-3.13.0-5.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/aarch64/os/Packages/pciutils-libs-3.13.0-5.el10.aarch64.rpm
     repoid: baseos
     size: 52476
@@ -2769,6 +2860,13 @@ arches:
     name: python3-rpm
     evr: 4.19.1.1-12.el10
     sourcerpm: rpm-4.19.1.1-12.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/aarch64/os/Packages/python3-setools-4.5.1-4.el10.aarch64.rpm
+    repoid: baseos
+    size: 734021
+    checksum: sha256:3d6400675d8e3d6fffd9ed4ba5accfba0631f9ee13bbed02c651ea3cbc3bc115
+    name: python3-setools
+    evr: 4.5.1-4.el10
+    sourcerpm: setools-4.5.1-4.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/aarch64/os/Packages/python3-setuptools-69.0.3-9.el10.noarch.rpm
     repoid: baseos
     size: 1658547
@@ -3269,6 +3367,12 @@ arches:
     checksum: sha256:2528a58e7e7909fec3f44ef2a0c0c07582a2916ed22559a8134aa7049c4bbcf3
     name: catatonit
     evr: 5:0.2.1-1.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/checkpolicy-3.8-1.el10.src.rpm
+    repoid: appstream-source
+    size: 162638
+    checksum: sha256:d1ce8c7f1bd6e13be5b1c40b23d6f0afa5df88cbeddb171c65a6b56bde90d0ce
+    name: checkpolicy
+    evr: 3.8-1.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/cloud-utils-0.33-11.el10.src.rpm
     repoid: appstream-source
     size: 75371
@@ -3329,6 +3433,12 @@ arches:
     checksum: sha256:1d905f095893648963db55d7d45f1883f205096b9aa7d94e28657019857c8855
     name: fstrm
     evr: 0.6.1-12.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/insights-client-3.10.0-1.el10.src.rpm
+    repoid: appstream-source
+    size: 1345055
+    checksum: sha256:b11c39e5a593cec62cad6a364bb0ad1ba60c44af535f547eaa90a2642e70491c
+    name: insights-client
+    evr: 3.10.0-1.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/libatasmart-0.19-30.el10.src.rpm
     repoid: appstream-source
     size: 276667
@@ -3425,6 +3535,18 @@ arches:
     checksum: sha256:40156d2e8b8b288912e3f4fff23dd8b83bbf5ccc4174d1f75686af1acb907676
     name: podman
     evr: 6:5.4.0-3.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/python-distro-1.9.0-5.el10.src.rpm
+    repoid: appstream-source
+    size: 84809
+    checksum: sha256:ed90d701d1c774eea5ff1e6d61f287885c8a68f07cfcb26c8da03c0527117d0b
+    name: python-distro
+    evr: 1.9.0-5.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/rhc-0.3.1-2.el10.src.rpm
+    repoid: appstream-source
+    size: 853625
+    checksum: sha256:73d88ebffca5abf6597cf27af13ac018cf74c0f793f21b1b00fcaf13d31d61b4
+    name: rhc
+    evr: 1:0.3.1-2.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/rpm-ostree-2025.7-2.el10.src.rpm
     repoid: appstream-source
     size: 23797380
@@ -3485,6 +3607,18 @@ arches:
     checksum: sha256:17e845d5c8e5b42f126b7a78b789c752d8c020b5cd6263a577f5f3b52680f263
     name: xkeyboard-config
     evr: 2.41-3.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/yggdrasil-0.4.5-2.el10.src.rpm
+    repoid: appstream-source
+    size: 2833286
+    checksum: sha256:3a893f61bb42dbfdd5b53342869f55b921403ba39780fe457667a730d6717b3c
+    name: yggdrasil
+    evr: 0.4.5-2.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/yggdrasil-worker-package-manager-0.2.3-3.el10.src.rpm
+    repoid: appstream-source
+    size: 163826
+    checksum: sha256:75ed76b9622a17386a9a2bb21cbc533847f77d5ddb8f3976f2db81357b1f168f
+    name: yggdrasil-worker-package-manager
+    evr: 0.2.3-3.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/NetworkManager-1.53.3-1.el10.src.rpm
     repoid: baseos-source
     size: 6412404
@@ -3923,6 +4057,12 @@ arches:
     checksum: sha256:accaffe30530ce488cc5d96cf6a22c58c548f8ad4c59b763b6dd477fb4c8eb89
     name: hostname
     evr: 3.23-14.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/hwdata-0.379-10.4.el10.src.rpm
+    repoid: baseos-source
+    size: 2561194
+    checksum: sha256:38340d86bb3c4f62d2bf85a002d636f2db776c2493ef30cf7faca9c5c8e8fe6c
+    name: hwdata
+    evr: 0.379-10.4.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/icu-74.2-4.el10.src.rpm
     repoid: baseos-source
     size: 25231999
@@ -4769,6 +4909,12 @@ arches:
     checksum: sha256:e3af11c7d1c2be7f5d0a877aa28bb703fd78a3970dc5ecb96e665932190ab41b
     name: selinux-policy
     evr: 40.13.25-1.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/setools-4.5.1-4.el10.src.rpm
+    repoid: baseos-source
+    size: 380949
+    checksum: sha256:349674750ffa2a3962c44fde8c25a524c526ce1bb030eb916e92f55f1a27a1cd
+    name: setools
+    evr: 4.5.1-4.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/setup-2.14.5-4.el10.src.rpm
     repoid: baseos-source
     size: 252126
@@ -5004,6 +5150,13 @@ arches:
     name: catatonit
     evr: 5:0.2.1-1.el10
     sourcerpm: catatonit-0.2.1-1.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/ppc64le/os/Packages/checkpolicy-3.8-1.el10.ppc64le.rpm
+    repoid: appstream
+    size: 394712
+    checksum: sha256:b496505fc831f7729228cdc8a4ad27d96871c4bc5a40f08be064a3600bb20e94
+    name: checkpolicy
+    evr: 3.8-1.el10
+    sourcerpm: checkpolicy-3.8-1.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/ppc64le/os/Packages/cloud-utils-growpart-0.33-11.el10.noarch.rpm
     repoid: appstream
     size: 35591
@@ -5137,6 +5290,13 @@ arches:
     name: gnupg2-smime
     evr: 2.4.5-2.el10
     sourcerpm: gnupg2-2.4.5-2.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/ppc64le/os/Packages/insights-client-3.10.0-1.el10.noarch.rpm
+    repoid: appstream
+    size: 1278258
+    checksum: sha256:628b5faa9897780e0d27810fc08db2eda0bc6ef2844008baf9e284debac22665
+    name: insights-client
+    evr: 3.10.0-1.el10
+    sourcerpm: insights-client-3.10.0-1.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/ppc64le/os/Packages/intel-gpu-firmware-20250314-15.el10.noarch.rpm
     repoid: appstream
     size: 9272813
@@ -5403,6 +5563,13 @@ arches:
     name: podman
     evr: 6:5.4.0-3.el10
     sourcerpm: podman-5.4.0-3.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/ppc64le/os/Packages/policycoreutils-python-utils-3.8-1.el10.noarch.rpm
+    repoid: appstream
+    size: 48756
+    checksum: sha256:804b114ce6f5eeb314cc4bf14d4b08a4181b090ef744e8757a54b95ebe0aae57
+    name: policycoreutils-python-utils
+    evr: 3.8-1.el10
+    sourcerpm: policycoreutils-3.8-1.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/ppc64le/os/Packages/python-unversioned-command-3.12.10-2.el10.noarch.rpm
     repoid: appstream
     size: 12960
@@ -5410,6 +5577,20 @@ arches:
     name: python-unversioned-command
     evr: 3.12.10-2.el10
     sourcerpm: python3.12-3.12.10-2.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/ppc64le/os/Packages/python3-audit-4.0.3-4.el10.ppc64le.rpm
+    repoid: appstream
+    size: 74779
+    checksum: sha256:c878b89cdf9c2427e0a61a780afbaf131153ab263a4b1dc879e3d4e3e9966f3d
+    name: python3-audit
+    evr: 4.0.3-4.el10
+    sourcerpm: audit-4.0.3-4.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/ppc64le/os/Packages/python3-distro-1.9.0-5.el10.noarch.rpm
+    repoid: appstream
+    size: 48911
+    checksum: sha256:27a9a36b6c0032b9e9dce3c10b4e7d4a28e772b9d9004273e21b43d0c162dd1b
+    name: python3-distro
+    evr: 1.9.0-5.el10
+    sourcerpm: python-distro-1.9.0-5.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/ppc64le/os/Packages/python3-file-magic-5.45-7.el10.noarch.rpm
     repoid: appstream
     size: 20755
@@ -5417,6 +5598,34 @@ arches:
     name: python3-file-magic
     evr: 5.45-7.el10
     sourcerpm: file-5.45-7.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/ppc64le/os/Packages/python3-libselinux-3.8-1.el10.ppc64le.rpm
+    repoid: appstream
+    size: 220224
+    checksum: sha256:7ef7fe9402210b4e5f745f642c6e3af915d990b3dc39070eac824cae82a5a446
+    name: python3-libselinux
+    evr: 3.8-1.el10
+    sourcerpm: libselinux-3.8-1.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/ppc64le/os/Packages/python3-libsemanage-3.8.1-1.el10.ppc64le.rpm
+    repoid: appstream
+    size: 86741
+    checksum: sha256:e60e77c0728c043e532e354b903e9cb3fe50033320bc1080dbe059e37c5728a0
+    name: python3-libsemanage
+    evr: 3.8.1-1.el10
+    sourcerpm: libsemanage-3.8.1-1.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/ppc64le/os/Packages/python3-policycoreutils-3.8-1.el10.noarch.rpm
+    repoid: appstream
+    size: 2323507
+    checksum: sha256:a876d9d28e5803ef0d2cc1cccea6c22c98a5631dea360d79e22836b00471c2fe
+    name: python3-policycoreutils
+    evr: 3.8-1.el10
+    sourcerpm: policycoreutils-3.8-1.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/ppc64le/os/Packages/rhc-0.3.1-2.el10.ppc64le.rpm
+    repoid: appstream
+    size: 3037549
+    checksum: sha256:2cdf41e9bfccbc185a5a87b9b426db63d7dcc89ddbfc6cfea72171d8e7ad942e
+    name: rhc
+    evr: 1:0.3.1-2.el10
+    sourcerpm: rhc-0.3.1-2.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/ppc64le/os/Packages/rpm-ostree-2025.7-2.el10.ppc64le.rpm
     repoid: appstream
     size: 4419453
@@ -5508,6 +5717,20 @@ arches:
     name: xkeyboard-config
     evr: 2.41-3.el10
     sourcerpm: xkeyboard-config-2.41-3.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/ppc64le/os/Packages/yggdrasil-0.4.5-2.el10.ppc64le.rpm
+    repoid: appstream
+    size: 5438816
+    checksum: sha256:4e720f8812739891d258d86e34b8d3315254a274514272bbf7fd49dac02e826e
+    name: yggdrasil
+    evr: 0.4.5-2.el10
+    sourcerpm: yggdrasil-0.4.5-2.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/ppc64le/os/Packages/yggdrasil-worker-package-manager-0.2.3-3.el10.ppc64le.rpm
+    repoid: appstream
+    size: 1625522
+    checksum: sha256:44964807acf24ce058c23930e6aeb9450432eb6c810d07e449f19d2c49e81616
+    name: yggdrasil-worker-package-manager
+    evr: 0.2.3-3.el10
+    sourcerpm: yggdrasil-worker-package-manager-0.2.3-3.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/ppc64le/os/Packages/zram-generator-1.1.2-14.el10.ppc64le.rpm
     repoid: appstream
     size: 450905
@@ -6243,6 +6466,13 @@ arches:
     name: hostname
     evr: 3.23-14.el10
     sourcerpm: hostname-3.23-14.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/ppc64le/os/Packages/hwdata-0.379-10.4.el10.noarch.rpm
+    repoid: baseos
+    size: 1722549
+    checksum: sha256:2194ea1c62ab0b9c541af7ab6bb5a55a249c85869005f0c1eaf2a06252a196d4
+    name: hwdata
+    evr: 0.379-10.4.el10
+    sourcerpm: hwdata-0.379-10.4.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/ppc64le/os/Packages/ima-evm-utils-1.6.2-2.el10.ppc64le.rpm
     repoid: baseos
     size: 77380
@@ -7384,6 +7614,13 @@ arches:
     name: pam-libs
     evr: 1.6.1-7.el10
     sourcerpm: pam-1.6.1-7.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/ppc64le/os/Packages/pciutils-3.13.0-5.el10.ppc64le.rpm
+    repoid: baseos
+    size: 110893
+    checksum: sha256:5a56bd43a391fbae7ae14fa2fe3a9a908369529f8a1b7c1210c2974247c3114e
+    name: pciutils
+    evr: 3.13.0-5.el10
+    sourcerpm: pciutils-3.13.0-5.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/ppc64le/os/Packages/pciutils-libs-3.13.0-5.el10.ppc64le.rpm
     repoid: baseos
     size: 56110
@@ -7706,6 +7943,13 @@ arches:
     name: python3-rpm
     evr: 4.19.1.1-12.el10
     sourcerpm: rpm-4.19.1.1-12.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/ppc64le/os/Packages/python3-setools-4.5.1-4.el10.ppc64le.rpm
+    repoid: baseos
+    size: 746447
+    checksum: sha256:5ec32474410fd8d5d198d547c0b7664a2953ea28f9a3e46577f380ed633b646f
+    name: python3-setools
+    evr: 4.5.1-4.el10
+    sourcerpm: setools-4.5.1-4.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/ppc64le/os/Packages/python3-setuptools-69.0.3-9.el10.noarch.rpm
     repoid: baseos
     size: 1658547
@@ -8206,6 +8450,12 @@ arches:
     checksum: sha256:2528a58e7e7909fec3f44ef2a0c0c07582a2916ed22559a8134aa7049c4bbcf3
     name: catatonit
     evr: 5:0.2.1-1.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/checkpolicy-3.8-1.el10.src.rpm
+    repoid: appstream-source
+    size: 162638
+    checksum: sha256:d1ce8c7f1bd6e13be5b1c40b23d6f0afa5df88cbeddb171c65a6b56bde90d0ce
+    name: checkpolicy
+    evr: 3.8-1.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/cloud-utils-0.33-11.el10.src.rpm
     repoid: appstream-source
     size: 75371
@@ -8266,6 +8516,12 @@ arches:
     checksum: sha256:1d905f095893648963db55d7d45f1883f205096b9aa7d94e28657019857c8855
     name: fstrm
     evr: 0.6.1-12.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/insights-client-3.10.0-1.el10.src.rpm
+    repoid: appstream-source
+    size: 1345055
+    checksum: sha256:b11c39e5a593cec62cad6a364bb0ad1ba60c44af535f547eaa90a2642e70491c
+    name: insights-client
+    evr: 3.10.0-1.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/libatasmart-0.19-30.el10.src.rpm
     repoid: appstream-source
     size: 276667
@@ -8362,6 +8618,18 @@ arches:
     checksum: sha256:40156d2e8b8b288912e3f4fff23dd8b83bbf5ccc4174d1f75686af1acb907676
     name: podman
     evr: 6:5.4.0-3.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/python-distro-1.9.0-5.el10.src.rpm
+    repoid: appstream-source
+    size: 84809
+    checksum: sha256:ed90d701d1c774eea5ff1e6d61f287885c8a68f07cfcb26c8da03c0527117d0b
+    name: python-distro
+    evr: 1.9.0-5.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/rhc-0.3.1-2.el10.src.rpm
+    repoid: appstream-source
+    size: 853625
+    checksum: sha256:73d88ebffca5abf6597cf27af13ac018cf74c0f793f21b1b00fcaf13d31d61b4
+    name: rhc
+    evr: 1:0.3.1-2.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/rpm-ostree-2025.7-2.el10.src.rpm
     repoid: appstream-source
     size: 23797380
@@ -8422,6 +8690,18 @@ arches:
     checksum: sha256:17e845d5c8e5b42f126b7a78b789c752d8c020b5cd6263a577f5f3b52680f263
     name: xkeyboard-config
     evr: 2.41-3.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/yggdrasil-0.4.5-2.el10.src.rpm
+    repoid: appstream-source
+    size: 2833286
+    checksum: sha256:3a893f61bb42dbfdd5b53342869f55b921403ba39780fe457667a730d6717b3c
+    name: yggdrasil
+    evr: 0.4.5-2.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/yggdrasil-worker-package-manager-0.2.3-3.el10.src.rpm
+    repoid: appstream-source
+    size: 163826
+    checksum: sha256:75ed76b9622a17386a9a2bb21cbc533847f77d5ddb8f3976f2db81357b1f168f
+    name: yggdrasil-worker-package-manager
+    evr: 0.2.3-3.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/NetworkManager-1.53.3-1.el10.src.rpm
     repoid: baseos-source
     size: 6412404
@@ -8836,6 +9116,12 @@ arches:
     checksum: sha256:accaffe30530ce488cc5d96cf6a22c58c548f8ad4c59b763b6dd477fb4c8eb89
     name: hostname
     evr: 3.23-14.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/hwdata-0.379-10.4.el10.src.rpm
+    repoid: baseos-source
+    size: 2561194
+    checksum: sha256:38340d86bb3c4f62d2bf85a002d636f2db776c2493ef30cf7faca9c5c8e8fe6c
+    name: hwdata
+    evr: 0.379-10.4.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/icu-74.2-4.el10.src.rpm
     repoid: baseos-source
     size: 25231999
@@ -9706,6 +9992,12 @@ arches:
     checksum: sha256:d72a13be2a18b19a273ac3176cba87cdc7abae4ff6de2fba1c4b58c10ad9801a
     name: servicelog
     evr: 1.1.16-8.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/setools-4.5.1-4.el10.src.rpm
+    repoid: baseos-source
+    size: 380949
+    checksum: sha256:349674750ffa2a3962c44fde8c25a524c526ce1bb030eb916e92f55f1a27a1cd
+    name: setools
+    evr: 4.5.1-4.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/setup-2.14.5-4.el10.src.rpm
     repoid: baseos-source
     size: 252126
@@ -9935,6 +10227,13 @@ arches:
     name: catatonit
     evr: 5:0.2.1-1.el10
     sourcerpm: catatonit-0.2.1-1.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/s390x/os/Packages/checkpolicy-3.8-1.el10.s390x.rpm
+    repoid: appstream
+    size: 372829
+    checksum: sha256:876646bcc793f5ee37a39d9b8a102ec1e94ab185368ed4fc38da429809ede7f7
+    name: checkpolicy
+    evr: 3.8-1.el10
+    sourcerpm: checkpolicy-3.8-1.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/s390x/os/Packages/cloud-utils-growpart-0.33-11.el10.noarch.rpm
     repoid: appstream
     size: 35591
@@ -10054,6 +10353,13 @@ arches:
     name: gnupg2-smime
     evr: 2.4.5-2.el10
     sourcerpm: gnupg2-2.4.5-2.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/s390x/os/Packages/insights-client-3.10.0-1.el10.noarch.rpm
+    repoid: appstream
+    size: 1278258
+    checksum: sha256:628b5faa9897780e0d27810fc08db2eda0bc6ef2844008baf9e284debac22665
+    name: insights-client
+    evr: 3.10.0-1.el10
+    sourcerpm: insights-client-3.10.0-1.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/s390x/os/Packages/intel-gpu-firmware-20250314-15.el10.noarch.rpm
     repoid: appstream
     size: 9272813
@@ -10313,6 +10619,13 @@ arches:
     name: podman
     evr: 6:5.4.0-3.el10
     sourcerpm: podman-5.4.0-3.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/s390x/os/Packages/policycoreutils-python-utils-3.8-1.el10.noarch.rpm
+    repoid: appstream
+    size: 48756
+    checksum: sha256:804b114ce6f5eeb314cc4bf14d4b08a4181b090ef744e8757a54b95ebe0aae57
+    name: policycoreutils-python-utils
+    evr: 3.8-1.el10
+    sourcerpm: policycoreutils-3.8-1.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/s390x/os/Packages/python-unversioned-command-3.12.10-2.el10.noarch.rpm
     repoid: appstream
     size: 12960
@@ -10320,6 +10633,20 @@ arches:
     name: python-unversioned-command
     evr: 3.12.10-2.el10
     sourcerpm: python3.12-3.12.10-2.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/s390x/os/Packages/python3-audit-4.0.3-4.el10.s390x.rpm
+    repoid: appstream
+    size: 75003
+    checksum: sha256:0e7922510916c25647fc4a1af9f9c51780552bb5338d957408e649d75b45ab96
+    name: python3-audit
+    evr: 4.0.3-4.el10
+    sourcerpm: audit-4.0.3-4.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/s390x/os/Packages/python3-distro-1.9.0-5.el10.noarch.rpm
+    repoid: appstream
+    size: 48911
+    checksum: sha256:27a9a36b6c0032b9e9dce3c10b4e7d4a28e772b9d9004273e21b43d0c162dd1b
+    name: python3-distro
+    evr: 1.9.0-5.el10
+    sourcerpm: python-distro-1.9.0-5.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/s390x/os/Packages/python3-file-magic-5.45-7.el10.noarch.rpm
     repoid: appstream
     size: 20755
@@ -10327,6 +10654,34 @@ arches:
     name: python3-file-magic
     evr: 5.45-7.el10
     sourcerpm: file-5.45-7.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/s390x/os/Packages/python3-libselinux-3.8-1.el10.s390x.rpm
+    repoid: appstream
+    size: 213255
+    checksum: sha256:efa8fce1bb16d8a5c24fdea50d89cd11e68757179137f6e72e9dcf4fbc363cd6
+    name: python3-libselinux
+    evr: 3.8-1.el10
+    sourcerpm: libselinux-3.8-1.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/s390x/os/Packages/python3-libsemanage-3.8.1-1.el10.s390x.rpm
+    repoid: appstream
+    size: 88055
+    checksum: sha256:77565470a0989f57235cdcd120a6a35f54607ea76f4482045f01d36517b6341e
+    name: python3-libsemanage
+    evr: 3.8.1-1.el10
+    sourcerpm: libsemanage-3.8.1-1.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/s390x/os/Packages/python3-policycoreutils-3.8-1.el10.noarch.rpm
+    repoid: appstream
+    size: 2323507
+    checksum: sha256:a876d9d28e5803ef0d2cc1cccea6c22c98a5631dea360d79e22836b00471c2fe
+    name: python3-policycoreutils
+    evr: 3.8-1.el10
+    sourcerpm: policycoreutils-3.8-1.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/s390x/os/Packages/rhc-0.3.1-2.el10.s390x.rpm
+    repoid: appstream
+    size: 3263283
+    checksum: sha256:7115a0ea6885b1bc753e21e02b30d6b26b0032f8f1630cbc001b8f74806d0ebd
+    name: rhc
+    evr: 1:0.3.1-2.el10
+    sourcerpm: rhc-0.3.1-2.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/s390x/os/Packages/rpm-ostree-2025.7-2.el10.s390x.rpm
     repoid: appstream
     size: 4941082
@@ -10418,6 +10773,20 @@ arches:
     name: xkeyboard-config
     evr: 2.41-3.el10
     sourcerpm: xkeyboard-config-2.41-3.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/s390x/os/Packages/yggdrasil-0.4.5-2.el10.s390x.rpm
+    repoid: appstream
+    size: 5873870
+    checksum: sha256:7992a99c5081700bcb441970f4d08b978c39f884d5a1f6fd4cf1baf7a0676dc3
+    name: yggdrasil
+    evr: 0.4.5-2.el10
+    sourcerpm: yggdrasil-0.4.5-2.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/s390x/os/Packages/yggdrasil-worker-package-manager-0.2.3-3.el10.s390x.rpm
+    repoid: appstream
+    size: 1731018
+    checksum: sha256:4b7e719c8fe82a53ff4e5a246192efe87632624a2bf2e14340b1db760ee1957d
+    name: yggdrasil-worker-package-manager
+    evr: 0.2.3-3.el10
+    sourcerpm: yggdrasil-worker-package-manager-0.2.3-3.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/s390x/os/Packages/zram-generator-1.1.2-14.el10.s390x.rpm
     repoid: appstream
     size: 567745
@@ -11083,6 +11452,13 @@ arches:
     name: hostname
     evr: 3.23-14.el10
     sourcerpm: hostname-3.23-14.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/s390x/os/Packages/hwdata-0.379-10.4.el10.noarch.rpm
+    repoid: baseos
+    size: 1722549
+    checksum: sha256:2194ea1c62ab0b9c541af7ab6bb5a55a249c85869005f0c1eaf2a06252a196d4
+    name: hwdata
+    evr: 0.379-10.4.el10
+    sourcerpm: hwdata-0.379-10.4.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/s390x/os/Packages/ima-evm-utils-1.6.2-2.el10.s390x.rpm
     repoid: baseos
     size: 74424
@@ -12182,6 +12558,20 @@ arches:
     name: pam-libs
     evr: 1.6.1-7.el10
     sourcerpm: pam-1.6.1-7.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/s390x/os/Packages/pciutils-3.13.0-5.el10.s390x.rpm
+    repoid: baseos
+    size: 107177
+    checksum: sha256:2407c37e0062cb81fd5aa95b1ee2505325401f2e11a085d8b078dd2143f32d6e
+    name: pciutils
+    evr: 3.13.0-5.el10
+    sourcerpm: pciutils-3.13.0-5.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/s390x/os/Packages/pciutils-libs-3.13.0-5.el10.s390x.rpm
+    repoid: baseos
+    size: 53095
+    checksum: sha256:a03796526b8793c19318afcbc61fcecb26bfe8563ed8d9ad9761e42dfaaeed8b
+    name: pciutils-libs
+    evr: 3.13.0-5.el10
+    sourcerpm: pciutils-3.13.0-5.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/s390x/os/Packages/pcre2-10.44-1.el10.3.s390x.rpm
     repoid: baseos
     size: 268921
@@ -12483,6 +12873,13 @@ arches:
     name: python3-rpm
     evr: 4.19.1.1-12.el10
     sourcerpm: rpm-4.19.1.1-12.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/s390x/os/Packages/python3-setools-4.5.1-4.el10.s390x.rpm
+    repoid: baseos
+    size: 800367
+    checksum: sha256:5782bc6aaec041fc5c91c86cd4a7c80bdc863fa9ab8019468ddc9ff38b422bf3
+    name: python3-setools
+    evr: 4.5.1-4.el10
+    sourcerpm: setools-4.5.1-4.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/s390x/os/Packages/python3-setuptools-69.0.3-9.el10.noarch.rpm
     repoid: baseos
     size: 1658547
@@ -12983,6 +13380,12 @@ arches:
     checksum: sha256:2528a58e7e7909fec3f44ef2a0c0c07582a2916ed22559a8134aa7049c4bbcf3
     name: catatonit
     evr: 5:0.2.1-1.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/checkpolicy-3.8-1.el10.src.rpm
+    repoid: appstream-source
+    size: 162638
+    checksum: sha256:d1ce8c7f1bd6e13be5b1c40b23d6f0afa5df88cbeddb171c65a6b56bde90d0ce
+    name: checkpolicy
+    evr: 3.8-1.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/cloud-utils-0.33-11.el10.src.rpm
     repoid: appstream-source
     size: 75371
@@ -13037,6 +13440,12 @@ arches:
     checksum: sha256:1d905f095893648963db55d7d45f1883f205096b9aa7d94e28657019857c8855
     name: fstrm
     evr: 0.6.1-12.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/insights-client-3.10.0-1.el10.src.rpm
+    repoid: appstream-source
+    size: 1345055
+    checksum: sha256:b11c39e5a593cec62cad6a364bb0ad1ba60c44af535f547eaa90a2642e70491c
+    name: insights-client
+    evr: 3.10.0-1.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/libatasmart-0.19-30.el10.src.rpm
     repoid: appstream-source
     size: 276667
@@ -13133,6 +13542,18 @@ arches:
     checksum: sha256:40156d2e8b8b288912e3f4fff23dd8b83bbf5ccc4174d1f75686af1acb907676
     name: podman
     evr: 6:5.4.0-3.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/python-distro-1.9.0-5.el10.src.rpm
+    repoid: appstream-source
+    size: 84809
+    checksum: sha256:ed90d701d1c774eea5ff1e6d61f287885c8a68f07cfcb26c8da03c0527117d0b
+    name: python-distro
+    evr: 1.9.0-5.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/rhc-0.3.1-2.el10.src.rpm
+    repoid: appstream-source
+    size: 853625
+    checksum: sha256:73d88ebffca5abf6597cf27af13ac018cf74c0f793f21b1b00fcaf13d31d61b4
+    name: rhc
+    evr: 1:0.3.1-2.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/rpm-ostree-2025.7-2.el10.src.rpm
     repoid: appstream-source
     size: 23797380
@@ -13193,6 +13614,18 @@ arches:
     checksum: sha256:17e845d5c8e5b42f126b7a78b789c752d8c020b5cd6263a577f5f3b52680f263
     name: xkeyboard-config
     evr: 2.41-3.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/yggdrasil-0.4.5-2.el10.src.rpm
+    repoid: appstream-source
+    size: 2833286
+    checksum: sha256:3a893f61bb42dbfdd5b53342869f55b921403ba39780fe457667a730d6717b3c
+    name: yggdrasil
+    evr: 0.4.5-2.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/yggdrasil-worker-package-manager-0.2.3-3.el10.src.rpm
+    repoid: appstream-source
+    size: 163826
+    checksum: sha256:75ed76b9622a17386a9a2bb21cbc533847f77d5ddb8f3976f2db81357b1f168f
+    name: yggdrasil-worker-package-manager
+    evr: 0.2.3-3.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/NetworkManager-1.53.3-1.el10.src.rpm
     repoid: baseos-source
     size: 6412404
@@ -13589,6 +14022,12 @@ arches:
     checksum: sha256:accaffe30530ce488cc5d96cf6a22c58c548f8ad4c59b763b6dd477fb4c8eb89
     name: hostname
     evr: 3.23-14.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/hwdata-0.379-10.4.el10.src.rpm
+    repoid: baseos-source
+    size: 2561194
+    checksum: sha256:38340d86bb3c4f62d2bf85a002d636f2db776c2493ef30cf7faca9c5c8e8fe6c
+    name: hwdata
+    evr: 0.379-10.4.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/icu-74.2-4.el10.src.rpm
     repoid: baseos-source
     size: 25231999
@@ -14177,6 +14616,12 @@ arches:
     checksum: sha256:2f3e827577573e84189923e4d402ba523e0e6d3d9dda09b02f8e013e237b4cd0
     name: pam
     evr: 1.6.1-7.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/pciutils-3.13.0-5.el10.src.rpm
+    repoid: baseos-source
+    size: 524000
+    checksum: sha256:4cbbe7a3aa423abf9471023f1ef908005bce7097f61f31b9efa89c318459ff96
+    name: pciutils
+    evr: 3.13.0-5.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/pcre2-10.44-1.el10.3.src.rpm
     repoid: baseos-source
     size: 1995565
@@ -14411,6 +14856,12 @@ arches:
     checksum: sha256:e3af11c7d1c2be7f5d0a877aa28bb703fd78a3970dc5ecb96e665932190ab41b
     name: selinux-policy
     evr: 40.13.25-1.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/setools-4.5.1-4.el10.src.rpm
+    repoid: baseos-source
+    size: 380949
+    checksum: sha256:349674750ffa2a3962c44fde8c25a524c526ce1bb030eb916e92f55f1a27a1cd
+    name: setools
+    evr: 4.5.1-4.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/setup-2.14.5-4.el10.src.rpm
     repoid: baseos-source
     size: 252126
@@ -14640,6 +15091,13 @@ arches:
     name: catatonit
     evr: 5:0.2.1-1.el10
     sourcerpm: catatonit-0.2.1-1.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/x86_64/os/Packages/checkpolicy-3.8-1.el10.x86_64.rpm
+    repoid: appstream
+    size: 366836
+    checksum: sha256:2640df51d2b5c6c62ab52db8d2f9e0a664f5a5d014d34b3beb4343a0d9452b66
+    name: checkpolicy
+    evr: 3.8-1.el10
+    sourcerpm: checkpolicy-3.8-1.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/x86_64/os/Packages/cloud-utils-growpart-0.33-11.el10.noarch.rpm
     repoid: appstream
     size: 35591
@@ -14773,6 +15231,13 @@ arches:
     name: gnupg2-smime
     evr: 2.4.5-2.el10
     sourcerpm: gnupg2-2.4.5-2.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/x86_64/os/Packages/insights-client-3.10.0-1.el10.noarch.rpm
+    repoid: appstream
+    size: 1278258
+    checksum: sha256:628b5faa9897780e0d27810fc08db2eda0bc6ef2844008baf9e284debac22665
+    name: insights-client
+    evr: 3.10.0-1.el10
+    sourcerpm: insights-client-3.10.0-1.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/x86_64/os/Packages/intel-gpu-firmware-20250314-15.el10.noarch.rpm
     repoid: appstream
     size: 9272813
@@ -15032,6 +15497,13 @@ arches:
     name: podman
     evr: 6:5.4.0-3.el10
     sourcerpm: podman-5.4.0-3.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/x86_64/os/Packages/policycoreutils-python-utils-3.8-1.el10.noarch.rpm
+    repoid: appstream
+    size: 48756
+    checksum: sha256:804b114ce6f5eeb314cc4bf14d4b08a4181b090ef744e8757a54b95ebe0aae57
+    name: policycoreutils-python-utils
+    evr: 3.8-1.el10
+    sourcerpm: policycoreutils-3.8-1.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/x86_64/os/Packages/python-unversioned-command-3.12.10-2.el10.noarch.rpm
     repoid: appstream
     size: 12960
@@ -15039,6 +15511,20 @@ arches:
     name: python-unversioned-command
     evr: 3.12.10-2.el10
     sourcerpm: python3.12-3.12.10-2.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/x86_64/os/Packages/python3-audit-4.0.3-4.el10.x86_64.rpm
+    repoid: appstream
+    size: 72465
+    checksum: sha256:b6d500f885e7e8929c937f3e33020e3f9c1b993e65e2a2df9183068e291d29b3
+    name: python3-audit
+    evr: 4.0.3-4.el10
+    sourcerpm: audit-4.0.3-4.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/x86_64/os/Packages/python3-distro-1.9.0-5.el10.noarch.rpm
+    repoid: appstream
+    size: 48911
+    checksum: sha256:27a9a36b6c0032b9e9dce3c10b4e7d4a28e772b9d9004273e21b43d0c162dd1b
+    name: python3-distro
+    evr: 1.9.0-5.el10
+    sourcerpm: python-distro-1.9.0-5.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/x86_64/os/Packages/python3-file-magic-5.45-7.el10.noarch.rpm
     repoid: appstream
     size: 20755
@@ -15046,6 +15532,34 @@ arches:
     name: python3-file-magic
     evr: 5.45-7.el10
     sourcerpm: file-5.45-7.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/x86_64/os/Packages/python3-libselinux-3.8-1.el10.x86_64.rpm
+    repoid: appstream
+    size: 206015
+    checksum: sha256:2f2bafdf8f39a63d803d834e74cc924af9e11fabf110e2d9c12b1bb2e1f33a00
+    name: python3-libselinux
+    evr: 3.8-1.el10
+    sourcerpm: libselinux-3.8-1.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/x86_64/os/Packages/python3-libsemanage-3.8.1-1.el10.x86_64.rpm
+    repoid: appstream
+    size: 83461
+    checksum: sha256:26fda150387de93cf136eb96d051587252d3a178fa1b9f3d09661653b5b21702
+    name: python3-libsemanage
+    evr: 3.8.1-1.el10
+    sourcerpm: libsemanage-3.8.1-1.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/x86_64/os/Packages/python3-policycoreutils-3.8-1.el10.noarch.rpm
+    repoid: appstream
+    size: 2323507
+    checksum: sha256:a876d9d28e5803ef0d2cc1cccea6c22c98a5631dea360d79e22836b00471c2fe
+    name: python3-policycoreutils
+    evr: 3.8-1.el10
+    sourcerpm: policycoreutils-3.8-1.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/x86_64/os/Packages/rhc-0.3.1-2.el10.x86_64.rpm
+    repoid: appstream
+    size: 3350041
+    checksum: sha256:f0ddc13c859e264bf277e3d48cede94a47e478d03f09c04d39b0fb076b5b280d
+    name: rhc
+    evr: 1:0.3.1-2.el10
+    sourcerpm: rhc-0.3.1-2.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/x86_64/os/Packages/rpm-ostree-2025.7-2.el10.x86_64.rpm
     repoid: appstream
     size: 4449566
@@ -15123,6 +15637,20 @@ arches:
     name: xkeyboard-config
     evr: 2.41-3.el10
     sourcerpm: xkeyboard-config-2.41-3.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/x86_64/os/Packages/yggdrasil-0.4.5-2.el10.x86_64.rpm
+    repoid: appstream
+    size: 5817206
+    checksum: sha256:1f48decda9ef7c35bd6090f423a4ae6bcb3d3236c1e9a88b544614ad637472c7
+    name: yggdrasil
+    evr: 0.4.5-2.el10
+    sourcerpm: yggdrasil-0.4.5-2.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/x86_64/os/Packages/yggdrasil-worker-package-manager-0.2.3-3.el10.x86_64.rpm
+    repoid: appstream
+    size: 1776797
+    checksum: sha256:ee9a070e2480ac45fd32b4ac5f3f5023000bbcd4052146854789e14ef7fba005
+    name: yggdrasil-worker-package-manager
+    evr: 0.2.3-3.el10
+    sourcerpm: yggdrasil-worker-package-manager-0.2.3-3.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/x86_64/os/Packages/zram-generator-1.1.2-14.el10.x86_64.rpm
     repoid: appstream
     size: 443303
@@ -15893,6 +16421,13 @@ arches:
     name: hostname
     evr: 3.23-14.el10
     sourcerpm: hostname-3.23-14.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/x86_64/os/Packages/hwdata-0.379-10.4.el10.noarch.rpm
+    repoid: baseos
+    size: 1722549
+    checksum: sha256:2194ea1c62ab0b9c541af7ab6bb5a55a249c85869005f0c1eaf2a06252a196d4
+    name: hwdata
+    evr: 0.379-10.4.el10
+    sourcerpm: hwdata-0.379-10.4.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/x86_64/os/Packages/ima-evm-utils-1.6.2-2.el10.x86_64.rpm
     repoid: baseos
     size: 74354
@@ -17027,6 +17562,13 @@ arches:
     name: pam-libs
     evr: 1.6.1-7.el10
     sourcerpm: pam-1.6.1-7.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/x86_64/os/Packages/pciutils-3.13.0-5.el10.x86_64.rpm
+    repoid: baseos
+    size: 107025
+    checksum: sha256:83bab2ba9c7170bca687a90de1b6e8ec314d0d57d136781ae103ab30c6d6e2b3
+    name: pciutils
+    evr: 3.13.0-5.el10
+    sourcerpm: pciutils-3.13.0-5.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/x86_64/os/Packages/pciutils-libs-3.13.0-5.el10.x86_64.rpm
     repoid: baseos
     size: 54538
@@ -17335,6 +17877,13 @@ arches:
     name: python3-rpm
     evr: 4.19.1.1-12.el10
     sourcerpm: rpm-4.19.1.1-12.el10.src.rpm
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/x86_64/os/Packages/python3-setools-4.5.1-4.el10.x86_64.rpm
+    repoid: baseos
+    size: 757861
+    checksum: sha256:518f1b35ce03748553d7dd0d82ace84a9a4f04dcd62cefa3f8dc267d3812872c
+    name: python3-setools
+    evr: 4.5.1-4.el10
+    sourcerpm: setools-4.5.1-4.el10.src.rpm
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/x86_64/os/Packages/python3-setuptools-69.0.3-9.el10.noarch.rpm
     repoid: baseos
     size: 1658547
@@ -17849,6 +18398,12 @@ arches:
     checksum: sha256:2528a58e7e7909fec3f44ef2a0c0c07582a2916ed22559a8134aa7049c4bbcf3
     name: catatonit
     evr: 5:0.2.1-1.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/checkpolicy-3.8-1.el10.src.rpm
+    repoid: appstream-source
+    size: 162638
+    checksum: sha256:d1ce8c7f1bd6e13be5b1c40b23d6f0afa5df88cbeddb171c65a6b56bde90d0ce
+    name: checkpolicy
+    evr: 3.8-1.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/cloud-utils-0.33-11.el10.src.rpm
     repoid: appstream-source
     size: 75371
@@ -17909,6 +18464,12 @@ arches:
     checksum: sha256:1d905f095893648963db55d7d45f1883f205096b9aa7d94e28657019857c8855
     name: fstrm
     evr: 0.6.1-12.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/insights-client-3.10.0-1.el10.src.rpm
+    repoid: appstream-source
+    size: 1345055
+    checksum: sha256:b11c39e5a593cec62cad6a364bb0ad1ba60c44af535f547eaa90a2642e70491c
+    name: insights-client
+    evr: 3.10.0-1.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/libatasmart-0.19-30.el10.src.rpm
     repoid: appstream-source
     size: 276667
@@ -18005,6 +18566,18 @@ arches:
     checksum: sha256:40156d2e8b8b288912e3f4fff23dd8b83bbf5ccc4174d1f75686af1acb907676
     name: podman
     evr: 6:5.4.0-3.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/python-distro-1.9.0-5.el10.src.rpm
+    repoid: appstream-source
+    size: 84809
+    checksum: sha256:ed90d701d1c774eea5ff1e6d61f287885c8a68f07cfcb26c8da03c0527117d0b
+    name: python-distro
+    evr: 1.9.0-5.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/rhc-0.3.1-2.el10.src.rpm
+    repoid: appstream-source
+    size: 853625
+    checksum: sha256:73d88ebffca5abf6597cf27af13ac018cf74c0f793f21b1b00fcaf13d31d61b4
+    name: rhc
+    evr: 1:0.3.1-2.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/rpm-ostree-2025.7-2.el10.src.rpm
     repoid: appstream-source
     size: 23797380
@@ -18065,6 +18638,18 @@ arches:
     checksum: sha256:17e845d5c8e5b42f126b7a78b789c752d8c020b5cd6263a577f5f3b52680f263
     name: xkeyboard-config
     evr: 2.41-3.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/yggdrasil-0.4.5-2.el10.src.rpm
+    repoid: appstream-source
+    size: 2833286
+    checksum: sha256:3a893f61bb42dbfdd5b53342869f55b921403ba39780fe457667a730d6717b3c
+    name: yggdrasil
+    evr: 0.4.5-2.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/AppStream/source/tree/Packages/yggdrasil-worker-package-manager-0.2.3-3.el10.src.rpm
+    repoid: appstream-source
+    size: 163826
+    checksum: sha256:75ed76b9622a17386a9a2bb21cbc533847f77d5ddb8f3976f2db81357b1f168f
+    name: yggdrasil-worker-package-manager
+    evr: 0.2.3-3.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/NetworkManager-1.53.3-1.el10.src.rpm
     repoid: baseos-source
     size: 6412404
@@ -18503,6 +19088,12 @@ arches:
     checksum: sha256:accaffe30530ce488cc5d96cf6a22c58c548f8ad4c59b763b6dd477fb4c8eb89
     name: hostname
     evr: 3.23-14.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/hwdata-0.379-10.4.el10.src.rpm
+    repoid: baseos-source
+    size: 2561194
+    checksum: sha256:38340d86bb3c4f62d2bf85a002d636f2db776c2493ef30cf7faca9c5c8e8fe6c
+    name: hwdata
+    evr: 0.379-10.4.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/icu-74.2-4.el10.src.rpm
     repoid: baseos-source
     size: 25231999
@@ -19355,6 +19946,12 @@ arches:
     checksum: sha256:e3af11c7d1c2be7f5d0a877aa28bb703fd78a3970dc5ecb96e665932190ab41b
     name: selinux-policy
     evr: 40.13.25-1.el10
+  - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/setools-4.5.1-4.el10.src.rpm
+    repoid: baseos-source
+    size: 380949
+    checksum: sha256:349674750ffa2a3962c44fde8c25a524c526ce1bb030eb916e92f55f1a27a1cd
+    name: setools
+    evr: 4.5.1-4.el10
   - url: https://composes.stream.centos.org/stream-10/production/CentOS-Stream-10-20250501.0/compose/BaseOS/source/tree/Packages/setup-2.14.5-4.el10.src.rpm
     repoid: baseos-source
     size: 252126
