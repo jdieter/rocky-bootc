@@ -28,8 +28,8 @@
   "customManagers": [
     {
       "customType": "regex",
-      "fileMatch": [
-        "date.txt"
+      "managerFilePatterns": [
+        "/date.txt/"
       ],
       "matchStrings": [
         "today=(?<currentValue>.*)"
@@ -40,10 +40,10 @@
     },
     {
       "customType": "regex",
-      "fileMatch": [
-        "cs.repo",
-        "cs-source.repo",
-        "Containerfile"
+      "managerFilePatterns": [
+        "/cs.repo/",
+        "/cs-source.repo/",
+        "/Containerfile/"
       ],
       "matchStrings": [
         "https://composes.stream.centos.org/production/(?<currentValue>.*)/compose/(.*)",
@@ -55,10 +55,10 @@
     },
     {
       "customType": "regex",
-      "fileMatch": [
-        "cs.repo",
-        "cs-source.repo",
-        "Containerfile"
+      "managerFilePatterns": [
+        "/cs.repo/",
+        "/cs-source.repo/",
+        "/Containerfile/"
       ],
       "matchStrings": [
         "https://composes.stream.centos.org/stream-10/production/(?<currentValue>.*)/compose/(.*)",
