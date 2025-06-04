@@ -1,2 +1,2 @@
 # Renovate uses this file to refresh the lockfile at least once a day
-today=2025-05-01
+today=2025-06-04
