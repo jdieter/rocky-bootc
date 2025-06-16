@@ -7,7 +7,7 @@ manifestdir=${1:-/usr/share/doc/bootc-base-imagectl/manifests}
 (cd fedora-bootc && ./install-manifests "$manifestdir")
 # But remove the fedora specific ones
 rm -vf $manifestdir/fedora*.yaml
-install -D -m 0664 -t $manifestdir minimal.yaml standard.yaml
+install -D -m 0664 -t $manifestdir minimal.yaml minimal-plus.hidden.yaml standard.yaml
 # And install dependency manifests
 cp -a includes $manifestdir
 # Set the default
