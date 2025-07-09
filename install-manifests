@@ -8,7 +8,7 @@ manifestdir=${1:-/usr/share/doc/bootc-base-imagectl/manifests}
 # Delete all top-level manifests; the canonical list of valid CentOS manifests is in this repo.
 rm -vf $manifestdir/*.yaml
 # Install our manifests.
-install -D -m 0664 -t $manifestdir minimal.yaml minimal-plus.hidden.yaml standard.yaml
+install -D -m 0664 -t $manifestdir minimal.yaml minimal-plus.hidden.yaml standard.yaml edge.hidden.yaml
 # And install dependency manifests
 cp -a includes $manifestdir
 # Set the default
