@@ -10,14 +10,14 @@ RUN dnf -y --nogpgcheck install rpm-ostree selinux-policy-targeted
 ARG MANIFEST=standard
 COPY . /src
 WORKDIR /src
-RUN --mount=type=cache,target=/workdir --mount=type=bind,rw,src=.,dst=/buildcontext,bind-propagation=shared \
+RUN --mount=type=cache,target=/workdir \
       /src/build.sh
 
 # This pulls in the rootfs generated in the previous step
 FROM oci-archive:./out.ociarchive
 # Need to reference builder here to force ordering. But since we have to run
 # something anyway, we might as well cleanup after ourselves.
-RUN --mount=type=bind,from=builder,src=.,target=/var/tmp --mount=type=bind,rw,src=.,dst=/buildcontext,bind-propagation=shared rm -v /buildcontext/out.ociarchive
+RUN --mount=type=bind,from=builder,src=.,target=/var/tmp rm -v /buildcontext/out.ociarchive
 # This is updated by renovate
 LABEL redhat.compose-id="CentOS-Stream-9-20250629.0"
 
