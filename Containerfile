@@ -26,9 +26,10 @@ LABEL redhat.compose-id="CentOS-Stream-10-20250730.0"
 LABEL containers.bootc="1" \
       ostree.bootable="1" \
       org.opencontainers.image.version=10 \
+      version=10 \
+      redhat.version-id=10 \
       bootc.diskimage-builder="quay.io/centos-bootc/bootc-image-builder" \
-      redhat.id="centos" \
-      redhat.version-id="10"
+      redhat.id="centos"
 # https://pagure.io/fedora-kiwi-descriptions/pull-request/52
 ENV container=oci
 # Make systemd the default
