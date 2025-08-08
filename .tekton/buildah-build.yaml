@@ -192,6 +192,27 @@ spec:
           - name: kind
             value: task
         resolver: bundles
+      # https://github.com/konflux-ci/build-definitions/tree/main/task/generate-labels
+    - name: generate-labels
+      params:
+      - name: label-templates
+        value:
+              # https://redhat-internal.slack.com/archives/C08066DBNCQ/p1731471761472769
+              # https://issues.redhat.com/browse/KONFLUX-4274
+              # https://gitlab.cee.redhat.com/releng/konflux-release-data/-/merge_requests/2886
+        - release=$ACTUAL_DATE_EPOCH
+      runAfter:
+          # To be closer to build-images
+      - prefetch-dependencies
+      taskRef:
+        params:
+        - name: name
+          value: generate-labels
+        - name: bundle
+          value: quay.io/konflux-ci/tekton-catalog/task-generate-labels:0.1@sha256:e1f4746dc33206a17867ead8f5c82a569cd925d352a19d108f205f54efc5589d
+        - name: kind
+          value: task
+        resolver: bundles
     - name: build-container-amd64
       params:
         - name: IMAGE
@@ -219,6 +240,9 @@ spec:
           value: $(tasks.prefetch-dependencies.results.CACHI2_ARTIFACT)
         - name: WORKINGDIR_MOUNT
           value: /buildcontext
+        - name: LABELS
+          value:
+          - $(tasks.generate-labels.results.labels[*])
       runAfter:
         - prefetch-dependencies
       taskRef:
@@ -263,6 +287,9 @@ spec:
           value: $(tasks.prefetch-dependencies.results.CACHI2_ARTIFACT)
         - name: WORKINGDIR_MOUNT
           value: /buildcontext
+        - name: LABELS
+          value:
+          - $(tasks.generate-labels.results.labels[*])
       runAfter:
         - prefetch-dependencies
       taskRef:
@@ -307,6 +334,9 @@ spec:
           value: $(tasks.prefetch-dependencies.results.CACHI2_ARTIFACT)
         - name: WORKINGDIR_MOUNT
           value: /buildcontext
+        - name: LABELS
+          value:
+          - $(tasks.generate-labels.results.labels[*])
       runAfter:
         - prefetch-dependencies
       taskRef:
@@ -351,6 +381,9 @@ spec:
           value: $(tasks.prefetch-dependencies.results.CACHI2_ARTIFACT)
         - name: WORKINGDIR_MOUNT
           value: /buildcontext
+        - name: LABELS
+          value:
+          - $(tasks.generate-labels.results.labels[*])
       runAfter:
         - prefetch-dependencies
       taskRef:
